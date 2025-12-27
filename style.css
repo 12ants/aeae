@@ -1,0 +1,2582 @@
+/*!
+Theme Name: aeae
+Theme URI: https://12ants.com/
+Author: 12ants
+Author URI: https://12ants.github.io
+Description: hello, monospace, everything, yes, woocommerce
+Version: 4.4.0
+Tested up to: 5.4
+Requires PHP: 5.6
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: aeae
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned.
+
+Normalizing styles have been helped along thanks to the fine work of
+Nicolas Gallagher and Jonathan Neal https://necolas.github.io/normalize.css/
+*/
+
+/*--------------------------------------------------------------
+>>> TABLE OF CONTENTS:
+----------------------------------------------------------------
+# Generic
+	- Normalize
+	- Box sizing
+# Base
+	- Typography
+	- Elements
+	- Links
+	- Forms
+## Layouts
+# Components
+	- Navigation
+	- Posts and pages
+	- Comments
+	- Widgets
+	- Media
+	- Captions
+	- Galleries
+# plugins
+	- Jetpack infinite scroll
+# Utilities
+	- Accessibility
+	- Alignments
+
+--------------------------------------------------------------*/
+
+/*--------------------------------------------------------------
+# Generic
+--------------------------------------------------------------*/
+
+/* Normalize
+--------------------------------------------- */
+
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+
+/* Document
+	 ========================================================================== */
+
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+	line-height: 1.15;
+	-webkit-text-size-adjust: 100%;
+}
+
+/* Sections
+	 ========================================================================== */
+
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+	margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+	display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+h1 {
+	font-size: 2em;
+	margin: 0.67em 0;
+}
+
+/* Grouping content
+	 ========================================================================== */
+
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+	box-sizing: content-box;
+	height: 0;
+	overflow: visible;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+	font-family: monospace, monospace;
+	font-size: 1em;
+}
+
+/* Text-level semantics
+	 ========================================================================== */
+
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+	background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+	border-bottom: none;
+	text-decoration: underline;
+	text-decoration: underline dotted;
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+	font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+	font-family: monospace, monospace;
+	font-size: 1em;
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+	font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+	font-size: 75%;
+	line-height: 0;
+	position: relative;
+	vertical-align: baseline;
+}
+
+sub {
+	bottom: -0.25em;
+}
+
+sup {
+	top: -0.5em;
+}
+
+/* Embedded content
+	 ========================================================================== */
+
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+img {
+	border-style: none;
+}
+
+/* Forms
+	 ========================================================================== */
+
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+	font-family: inherit;
+	font-size: 100%;
+	line-height: 1.15;
+	margin: 0;
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+button,
+input {
+	overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+button,
+select {
+	text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+	-webkit-appearance: button;
+}
+
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+	border-style: none;
+	padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+	outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+	padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *		`fieldset` elements in all browsers.
+ */
+legend {
+	box-sizing: border-box;
+	color: inherit;
+	display: table;
+	max-width: 100%;
+	padding: 0;
+	white-space: normal;
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+	vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+	overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type="checkbox"],
+[type="radio"] {
+	box-sizing: border-box;
+	padding: 0;
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+	height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+[type="search"] {
+	-webkit-appearance: textfield;
+	outline-offset: -2px;
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type="search"]::-webkit-search-decoration {
+	-webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+	-webkit-appearance: button;
+	font: inherit;
+}
+
+/* Interactive
+	 ========================================================================== */
+
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+	display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+	display: list-item;
+}
+
+/* Misc
+	 ========================================================================== */
+
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+	display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+	display: none;
+}
+
+/* Box sizing
+--------------------------------------------- */
+
+/* Inherit box-sizing to more easily change it's value on a component level.
+@link http://css-tricks.com/inheriting-box-sizing-probably-slightly-better-best-practice/ */
+*,
+*::before,
+*::after {
+	box-sizing: inherit;
+}
+
+html {
+	box-sizing: border-box;
+}
+
+/*--------------------------------------------------------------
+# Base
+--------------------------------------------------------------*/
+
+/* Typography
+--------------------------------------------- */
+body,
+button,
+input,
+select,
+optgroup,
+textarea {
+	color: #404040;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	font-size: 1rem;
+	line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	clear: both;
+}
+
+p {
+	margin-bottom: 1.5em;
+}
+
+dfn,
+cite,
+em,
+i {
+	font-style: italic;
+}
+
+blockquote {
+	margin: 0 1.5em;
+}
+
+address {
+	margin: 0 0 1.5em;
+}
+
+pre {
+	background: #eee;
+	font-family: "Courier 10 Pitch", courier, monospace;
+	line-height: 1.6;
+	margin-bottom: 1.6em;
+	max-width: 100%;
+	overflow: auto;
+	padding: 1.6em;
+}
+
+code,
+kbd,
+tt,
+var {
+	font-family: monaco, consolas, "Andale Mono", "DejaVu Sans Mono", monospace;
+}
+
+abbr,
+acronym {
+	border-bottom: 1px dotted #666;
+	cursor: help;
+}
+
+mark,
+ins {
+	background: #fff9c0;
+	text-decoration: none;
+}
+
+big {
+	font-size: 125%;
+}
+
+/* Elements
+--------------------------------------------- */
+body {
+	background: #fff;
+}
+
+hr {
+	background-color: #ccc;
+	border: 0;
+	height: 1px;
+	margin-bottom: 1.5em;
+}
+
+ul,
+ol {
+	margin: 0 0 1.5em 3em;
+}
+
+ul {
+	list-style: disc;
+}
+
+ol {
+	list-style: decimal;
+}
+
+li > ul,
+li > ol {
+	margin-bottom: 0;
+	margin-left: 1.5em;
+}
+
+dt {
+	font-weight: 700;
+}
+
+dd {
+	margin: 0 1.5em 1.5em;
+}
+
+/* Make sure embeds and iframes fit their containers. */
+embed,
+iframe,
+object {
+	max-width: 100%;
+}
+
+img {
+	height: auto;
+	max-width: 100%;
+}
+
+figure {
+	margin: 1em 0;
+}
+
+table {
+	margin: 0 0 1.5em;
+	width: 100%;
+}
+
+/* Links
+--------------------------------------------- */
+a {
+	color: #4169e1;
+}
+
+a:visited {
+	color: #800080;
+}
+
+a:hover,
+a:focus,
+a:active {
+	color: #191970;
+}
+
+a:focus {
+	outline: thin dotted;
+}
+
+a:hover,
+a:active {
+	outline: 0;
+}
+
+/* Forms
+--------------------------------------------- */
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+	border: 1px solid;
+	border-color: #ccc #ccc #bbb;
+	border-radius: 3px;
+	background: #e6e6e6;
+	color: rgba(0, 0, 0, 0.8);
+	line-height: 1;
+	padding: 0.6em 1em 0.4em;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="reset"]:hover,
+input[type="submit"]:hover {
+	border-color: #ccc #bbb #aaa;
+}
+
+button:active,
+button:focus,
+input[type="button"]:active,
+input[type="button"]:focus,
+input[type="reset"]:active,
+input[type="reset"]:focus,
+input[type="submit"]:active,
+input[type="submit"]:focus {
+	border-color: #aaa #bbb #bbb;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+input[type="tel"],
+input[type="range"],
+input[type="date"],
+input[type="month"],
+input[type="week"],
+input[type="time"],
+input[type="datetime"],
+input[type="datetime-local"],
+input[type="color"],
+textarea {
+	color: #666;
+	border: 1px solid #ccc;
+	border-radius: 3px;
+	padding: 3px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="password"]:focus,
+input[type="search"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+input[type="range"]:focus,
+input[type="date"]:focus,
+input[type="month"]:focus,
+input[type="week"]:focus,
+input[type="time"]:focus,
+input[type="datetime"]:focus,
+input[type="datetime-local"]:focus,
+input[type="color"]:focus,
+textarea:focus {
+	color: #111;
+}
+
+select {
+	border: 1px solid #ccc;
+}
+
+textarea {
+	width: 100%;
+}
+
+/*--------------------------------------------------------------
+# Layouts
+--------------------------------------------------------------*/
+
+/*--------------------------------------------------------------
+# Components
+--------------------------------------------------------------*/
+
+/* Navigation
+--------------------------------------------- */
+.main-navigation {
+	display: block;
+	width: 100%;
+}
+
+.main-navigation ul {
+	display: none;
+	list-style: none;
+	margin: 0;
+	padding-left: 0;
+}
+
+.main-navigation ul ul {
+	box-shadow: 0 3px 3px rgba(0, 0, 0, 0.2);
+	float: left;
+	position: absolute;
+	top: 100%;
+	left: -999em;
+	z-index: 99999;
+}
+
+.main-navigation ul ul ul {
+	left: -999em;
+	top: 0;
+}
+
+.main-navigation ul ul li:hover > ul,
+.main-navigation ul ul li.focus > ul {
+	display: block;
+	left: auto;
+}
+
+.main-navigation ul ul a {
+	width: 200px;
+}
+
+.main-navigation ul li:hover > ul,
+.main-navigation ul li.focus > ul {
+	left: auto;
+}
+
+.main-navigation li {
+	position: relative;
+}
+
+.main-navigation a {
+	display: block;
+	text-decoration: none;
+}
+
+/* Small menu. */
+.menu-toggle,
+.main-navigation.toggled ul {
+	display: block;
+}
+
+@media screen and (min-width: 37.5em) {
+
+	.menu-toggle {
+		display: none;
+	}
+
+	.main-navigation ul {
+		display: flex;
+	}
+}
+
+.site-main .comment-navigation,
+.site-main
+.posts-navigation,
+.site-main
+.post-navigation {
+	margin: 0 0 1.5em;
+}
+
+.comment-navigation .nav-links,
+.posts-navigation .nav-links,
+.post-navigation .nav-links {
+	display: flex;
+}
+
+.comment-navigation .nav-previous,
+.posts-navigation .nav-previous,
+.post-navigation .nav-previous {
+	flex: 1 0 50%;
+}
+
+.comment-navigation .nav-next,
+.posts-navigation .nav-next,
+.post-navigation .nav-next {
+	text-align: end;
+	flex: 1 0 50%;
+}
+
+/* Posts and pages
+--------------------------------------------- */
+.sticky {
+	display: block;
+}
+
+.post,
+.page {
+	margin: 0 0 1.5em;
+}
+
+.updated:not(.published) {
+	display: none;
+}
+
+.page-content,
+.entry-content,
+.entry-summary {
+	margin: 1.5em 0 0;
+}
+
+.page-links {
+	clear: both;
+	margin: 0 0 1.5em;
+}
+
+/* Comments
+--------------------------------------------- */
+.comment-content a {
+	word-wrap: break-word;
+}
+
+.bypostauthor {
+	display: block;
+}
+
+/* Widgets
+--------------------------------------------- */
+.widget {
+	margin: 0 0 1.5em;
+}
+
+.widget select {
+	max-width: 100%;
+}
+
+/* Media
+--------------------------------------------- */
+.page-content .wp-smiley,
+.entry-content .wp-smiley,
+.comment-content .wp-smiley {
+	border: none;
+	margin-bottom: 0;
+	margin-top: 0;
+	padding: 0;
+}
+
+/* Make sure logo link wraps around logo image. */
+.custom-logo-link {
+	display: inline-block;
+}
+
+/* Captions
+--------------------------------------------- */
+.wp-caption {
+	margin-bottom: 1.5em;
+	max-width: 100%;
+}
+
+.wp-caption img[class*="wp-image-"] {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.wp-caption .wp-caption-text {
+	margin: 0.8075em 0;
+}
+
+.wp-caption-text {
+	text-align: center;
+}
+
+/* Galleries
+--------------------------------------------- */
+.gallery {
+	margin-bottom: 1.5em;
+	display: grid;
+	grid-gap: 1.5em;
+}
+
+.gallery-item {
+	display: inline-block;
+	text-align: center;
+	width: 100%;
+}
+
+.gallery-columns-2 {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.gallery-columns-3 {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery-columns-4 {
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.gallery-columns-5 {
+	grid-template-columns: repeat(5, 1fr);
+}
+
+.gallery-columns-6 {
+	grid-template-columns: repeat(6, 1fr);
+}
+
+.gallery-columns-7 {
+	grid-template-columns: repeat(7, 1fr);
+}
+
+.gallery-columns-8 {
+	grid-template-columns: repeat(8, 1fr);
+}
+
+.gallery-columns-9 {
+	grid-template-columns: repeat(9, 1fr);
+}
+
+.gallery-caption {
+	display: block;
+}
+
+/*--------------------------------------------------------------
+# Plugins
+--------------------------------------------------------------*/
+
+/* Jetpack infinite scroll
+--------------------------------------------- */
+
+/* Hide the Posts Navigation and the Footer when Infinite Scroll is in use. */
+.infinite-scroll .posts-navigation,
+.infinite-scroll.neverending .site-footer {
+	display: none;
+}
+
+/* Re-display the Theme Footer when Infinite Scroll has reached its end. */
+.infinity-end.neverending .site-footer {
+	display: block;
+}
+
+/*--------------------------------------------------------------
+# Utilities
+--------------------------------------------------------------*/
+
+/* Accessibility
+--------------------------------------------- */
+
+/* Text meant only for screen readers. */
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+	background-color: #f1f1f1;
+	border-radius: 3px;
+	box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
+	clip: auto !important;
+	clip-path: none;
+	color: #21759b;
+	display: block;
+	font-size: 0.875rem;
+	font-weight: 700;
+	height: auto;
+	left: 5px;
+	line-height: normal;
+	padding: 15px 23px 14px;
+	text-decoration: none;
+	top: 5px;
+	width: auto;
+	z-index: 100000;
+}
+
+/* Do not show the outline on the skip link target. */
+#primary[tabindex="-1"]:focus {
+	outline: 0;
+}
+
+/* Alignments
+--------------------------------------------- */
+.alignleft {
+
+	/*rtl:ignore*/
+	float: left;
+
+	/*rtl:ignore*/
+	margin-right: 1.5em;
+	margin-bottom: 1.5em;
+}
+
+.alignright {
+
+	/*rtl:ignore*/
+	float: right;
+
+	/*rtl:ignore*/
+	margin-left: 1.5em;
+	margin-bottom: 1.5em;
+}
+
+.aligncenter {
+	clear: both;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 1.5em;
+}
+
+
+
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+/*  */
+
+.toggled #primary-menu {
+  font-size: 1rem;
+  display: flex;
+  flex-direction:;
+  gap: 12vmin;
+  max-width: min-content;
+  position: fixed;
+  transition: .2s;
+  z-index: 111;
+  flex-wrap: wrap;
+	top:;margin-top:10vmin;
+	height:;
+  justify-content: space-evenly;
+  background: none;
+  backface-visibility: hidden;
+  cursor: alias;
+}
+
+.toggled #primary-menu a {
+	position:relative; 
+	transition: .2s;
+
+z-index:44444;}
+* {
+font-size: .8rem;
+margin: ;
+color: ;
+	max-width:100%;
+}
+.menu{text-align:center;white-space:break-spaces;}
+#menu-down,#menu-up{
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+line-height: 2.6;
+gap: 2.2em;
+width: 90%;
+padding: 0 5%
+}
+/*  */
+/*  */
+#primary-menu a {
+font-size: 16px;
+color: #000b;
+	margin:.1rem;
+padding: 8px 28px;
+border: 1.2px dashed #0008;
+background: #00000004;
+box-shadow: 1px 1px #00000066, 2px 2px #888, 2.4px 2.4px 0 #222;
+text-shadow: 0 0 12px #f412
+}
+
+#primary-menu a:hover {
+transform: translate(-4px, -4px);
+transition: ease-out .4s;
+background: #fff;
+box-shadow: 1px 1px #888, 2px 2px #888, 6px 6px 22px #00000026, 2px 2px 22px 2px #fffb
+}
+
+/*  */
+/*  */
+
+
+
+#primary-menu a {
+font-size: .8rem;
+padding: 8px 28px;
+border: 1px dashed #2222;
+background: #fbfbfb;
+position: relative;
+left: -2px
+}
+
+#primary-menu a:hover {
+transform: translate(-4px, -4px);
+transition: ease-out .2s;
+background: #fff;
+box-shadow: 1px 1px #888, 2px 2px #888, 6px 6px 22px #00000026, 2px 2px 22px 2px #fffb
+}
+
+
+
+.menu-toggle {
+position: fixed;
+top: 0px;
+left: 0px;
+background: #445555bb00 ;
+z-index:2;
+border:1.2px solid #ffffff00;
+display: flex;justify-content:right;
+transition: ease-out .2s
+;padding:5px 8px;width:2.5rem;height:2.5rem;
+content:url(https://img.icons8.com/menu);
+	} 
+
+@media (min-width: 400px) {
+.menu-toggle {
+	position: fixed;
+
+top: -125px;
+left: -125px;
+background: #0000ff ;
+}
+}
+
+.toggled .menu-toggle::after {
+content:url(https://img.icons8.com/color/end);
+width:52px;
+height:52px;
+	filter:drop-shadow(2px 2px 5px #000000)drop-shadow(0px -1px 6px #ff88bb55) ;
+}
+
+.toggled .menu-toggle {
+	top:0;content:none;
+	text-align:right;
+	right:0;
+
+	border:1rem solid #000000 ;
+	border-radius:0;
+	position:fixed;
+	z-index:1;
+	
+	background:radial-gradient(circle ,#000000,2%, #228888 ,5%, #440000,40%,#ff44ff);
+	background-size:800% 555%;
+	background-position:center;
+	transition:ease-in-out .52s;
+width:100vw;height:100vh;z-index:11;
+mix-blend-mode:hard-light ;
+
+}
+
+.toggled .menu-toggle:hover {
+transition: ease-in .52s;
+cursor: pointer;
+background:radial-gradient(circle,#ff0000,12%,#ff0000,22%,#444555);background-size:52% 25%;
+	background-position:center;
+
+}
+.menu-toggle:hover {
+	background:#ffffff;transition: ease-in-out .2s;
+cursor: pointer;
+}
+
+li,
+ul {
+margin: 0;
+list-style: none;
+text-indent: 0;
+}
+
+*,body,html,p,h4,* * {
+font-family: monospace;
+	font-size:.8rem;
+}
+body,html {
+font-family: monospace;
+	font-size:16px;
+}
+
+@media (max-width: 400px) {
+	header {height:5rem;}
+	#primary-menu {background:none;
+	display:;text-decoration:none;border:0;margin-top:4px;box-shadow:none;
+	position:relative;z-index:-2;
+height: 0;font-size:0;
+background: ;transition: .1s;
+
+}
+.toggled	#primary-menu a{height: unset;font-size:.8rem!important;
+
+	}
+/* 	#primary-menu::before {
+content:url(https://img.icons8.com/menu);
+		color:#aaa000; */
+	}.toggled	#primary-menu::before {
+content:none;
+		color:#aaa000;
+	}
+}
+
+@media (max-width: 400px) {
+.toggled #primary-menu {
+top: 22vmin;
+transition: .1s;
+overflow: visible;
+height: ;
+position: ;
+background: #ffffffbb;
+}
+}
+
+html {
+width: 100%;
+background: #efefef ;
+overflow-x: hidden
+}
+html::-webkit-scrollbar  {
+transition: .2s;
+	z-index:99999999;transition:.2s;
+width: 5px;
+background: #fff
+}
+
+html::-webkit-scrollbar:hover {
+transition: .2s;
+width: 12px;
+background: #fff;
+	z-index:99999999;transition:.2s;
+cursor: pointer;
+}
+
+html::-webkit-scrollbar-thumb {
+	
+	border:1px solid #000000aa;
+	z-index:99999999;transition:.2s;
+background: #bbbbbb;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+	z-index:99999999;transition:.2s;
+cursor: pointer;
+width: 12px;
+background: rgb(0 215 215 / .4)
+}
+
+table.wc-block-cart-items .wc-block-cart-items__row {
+display: table-row;
+padding: 10px 10px 8px 4px !important;
+border: 1px dashed #4448;
+border-radius: 8px;
+margin-bottom: 6px;
+margin-top: 0;
+background: #fff
+}
+header{
+width:100%;	
+}
+body {
+font-family: monospace ;
+font-size:.8rem;
+	font-weight:400;
+	margin: 0;
+width: 100vw;
+height: 100%;
+overflow-x: hidden;
+background: #efefef ;
+color: #000d;
+line-height: 1.4
+}
+
+img.wp-post-image {
+width: 480px !important;
+height: auto;
+max-height: 500px
+}
+
+a,
+a:active,
+a:visited {
+transition: 0 ease-out;
+outline: 0 dashed #fbf1;
+outline-offset: 2px;
+color: #222e;
+text-decoration: underline dashed #0006
+}
+
+a:hover,
+a:active:hover,
+a:visited:hover {
+transition: .2s ease;
+color: #024;
+text-decoration: underline dashed #0008
+}
+
+.site {
+margin: 0 auto 66px;
+display: flex;
+outline: 1.2px dashed #bbbb;
+background: #fefefe;
+width: calc(100vw - 24px);
+max-width: 900px;
+flex-direction: column;
+align-items: center;
+box-shadow: 0 0 118px 42px #fff, 0 0 42px #0001;
+padding: 12px;
+padding-bottom: 60px
+}
+
+.site-info {
+opacity: 0
+}
+
+.woocommerce-breadcrumb a:first-child {
+padding-left: 12px
+}
+
+.woocommerce-breadcrumb a {
+padding: 0
+}
+
+a {
+text-underline-offset: 2.4px
+}
+
+.wp-block-search__input {
+width: 100%
+}
+
+.site-description {
+position: absolute;
+font-size: 16px;
+letter-spacing: 8px;
+top: 40px;
+right: 16px;
+z-index: -1;
+width: 100;
+left: 22px;
+text-align: center;
+transform: translatex(0%)
+}
+
+.wp-block-search__inside-wrapper label,
+.screen-reader-text,
+.site-title,
+.woocommerce-result-count,
+.rating,
+.star-rating,
+.page-title,
+a.button.product_type_variable {
+display: none
+}
+
+li,
+ul {
+list-style: none
+}
+
+.wp-block-search {
+width: 50%;
+margin: 2px auto
+}
+
+.orderby {
+background: #fffb;
+border: 1px solid #bbbb;
+border-radius: 2px;
+color: #000b;
+font-family: monospace;
+font-weight: 400;
+margin: 12px 12px 8px;
+padding: 2px;
+font-size: .8rem;
+}
+
+.product_meta {
+border-top: 1px dashed #4444;
+padding-top: 42px;
+margin-top: 42px;
+margin-bottom: 12px;
+width: 100%;
+opacity: .8;
+display: block
+}
+
+.products .product {
+max-width: 49%;
+width: 280px;
+margin: 0;
+min-width: 28%;
+padding: 2px 0 16px;
+text-align: center;
+background: #fff;
+display: block;
+line-height: 1.22;
+border: 1.2px dashed #0004;
+box-shadow: 1px 1px #888, 2px 2px #888
+}
+
+img {
+max-width: 100% !important;
+height: auto
+}
+
+@media (orientation:portrait) {
+.products .product {
+width: 48%
+}
+}
+
+.products .product:hover {
+transform: translate(-4px, -4px);
+transition: ease-out .4s;
+background: #fff;
+box-shadow: 1px 1px #888, 2px 2px #888, 6px 6px 22px #00000026, 2px 2px 22px 2px #fffb
+}
+
+span.quantity {
+margin: auto;
+text-align: center;
+display: block
+}
+
+div.woocommerce-product-gallery.woocommerce-product-gallery--with-images.woocommerce-product-gallery--columns-4.images {
+border: 1px dashed #2222;
+border-radius: 2px
+}
+
+.site-branding {
+width: 100%;
+display: flex;
+justify-content: flex-end
+}
+
+img.custom-logo {
+text-align: left;
+margin: 0 0 22px auto;
+max-width: 260px;
+height: auto;
+width: 260px;
+position: relative;
+padding: .8em
+}
+
+.products {
+position: relative;
+left: -2px;
+width: calc(100%);
+display: flex;
+gap: 16px 6px;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-evenly
+}
+
+ul.products li.product img {
+margin: auto;
+display: block;
+width: 100vw;
+max-width: 100%;
+height: auto
+}
+
+h2 {
+display: block;
+margin-block-start: 0;
+margin-block-end: 0;
+margin-inline-start: 0;
+margin-inline-end: 0;
+font-weight: 400;
+unicode-bidi: isolate
+}
+
+ul {
+display: block;
+list-style-type: disc;
+margin-block-start: 0;
+margin-block-end: 0;
+margin-inline-start: 0;
+margin-inline-end: 0;
+padding-inline-start: 0;
+unicode-bidi: isolate
+}
+
+h1,
+h2 {
+font-size: .9rem;
+text-align: center;
+text-decoration: 2.4px underline dashed #6664
+}
+
+h1.entry-title {
+line-height: 1;
+font-size: .8rem;
+background: #fff;
+margin: 12px 0 0;
+border: 0 dashed #2224;
+text-decoration: none;
+font-weight: 400;
+letter-spacing: 14px;
+color: #000b;
+text-transform: uppercase;
+padding: 6px
+}
+
+.woocommerce-breadcrumb {
+padding: 2em 0 1.2em
+}
+
+.entry-title {
+line-height: .6;
+font-size: 1.8em;
+letter-spacing: 4px;
+color: #000
+}
+
+.entry-summary {
+line-height: .8;
+text-align: center
+}
+
+.woocommerce-breadcrumb {
+padding: 2em 0 1.2em
+}
+
+.main-navigation ul {
+display: flex;
+flex-wrap: wrap;
+gap: 8px 0;
+max-width: 100vw;
+width: calc(100% - 32px);
+align-items: center;
+justify-content: space-around;
+padding: 0;
+list-style: none;
+margin: -16px 0 22px 0;
+transition: ease-in-out .4s;
+}
+
+
+.entry-title {
+line-height: .6;
+font-size: .8rem;
+letter-spacing: 4px;
+color: #000
+}
+
+.entry-summary {
+line-height: .8;
+text-align: center
+}
+
+.menu-up-container,
+.menu-down-container {
+width: ;
+position: relative;
+display: flex;
+justify-content: center;
+max-width: 100vw
+}
+
+span.wc-block-cart-item__total {
+padding-right: 6px
+}
+
+span .p-HeightObserverProvider-container {
+margin: auto;
+position: relative;
+text-align: center;
+padding: 44px 0 6px
+}
+
+.wooac-popup,
+.hide,
+.reset_variations,
+.add_to_cart_button,
+.woocommerce-ordering {
+display: none
+}
+
+.single_variation_wrap a {
+position: absolute;
+display: none;
+padding: 12px 12px;
+background: #f6f6f6;
+margin: auto 6px;
+margin-top: 150px;
+z-index: 2;
+width: 100px;
+left: calc(50vw - 56px);
+line-height: 1.2;
+border: 2px dashed #ddd;
+border-radius: 2px;
+color: #888888 !important;
+text-decoration: none
+}
+
+.summary.entry-summary .price {
+margin-bottom: 12px
+}
+
+.wc-block-components-button:not(.is-link).outlined {
+background-color: #fff;
+color: #000;
+opacity: 1
+}
+
+.has-text-align-center {
+text-align: center
+}
+
+.widget_shopping_cart_content {
+width: min-content;
+z-index: -9;
+display: flex;
+flex-direction: column
+}
+
+.button.wc-forward:not(.checkout) {
+display: none
+}
+
+button.single_add_to_cart_button.button.alt:hover {
+background: #fff;
+cursor: pointer
+}
+
+input {
+min-width: 40px;
+display: ;
+z-index: 2;
+padding: 2px !important;
+font-size: 14px !important;
+outline: 1px solid #bbbbbb !important;
+align-items: ;
+display: inline-block !important;
+-webkit-user-modify: read-only !important;
+content: none !important;
+writing-mode: inherit !important;
+}
+
+button.single_add_to_cart_button.button.alt {
+box-shadow: 0 0 12px 8px #ffffffbb, 0 0 28px #0004;
+letter-spacing: 1px;
+background: #f6f6f6;
+width: 10px;
+padding: 6px;
+display: inline-block;
+border: 2px outset #bbb6;
+font-size: 16px;
+border-radius: 2.6px;
+}
+
+.cart-contents span.count {
+position: absolute;
+top: 0;
+display: flex;
+left: 28px;
+color: #000;
+background: #fff;
+width: 22px;
+height: 22px;
+text-align: center;
+justify-content: center;
+align-items: center;
+border: 1px solid;
+border-radius: 50%;
+text-indent: -1px
+}
+
+.summary {
+line-height: .8;
+text-align: center;
+display: flex;
+width: 100%;
+flex-direction: column;
+align-items: center;
+flex-wrap: wrap;
+padding-bottom: 22px
+}
+
+.variations_form {
+  background: #fffb;
+  display: flex;
+  margin: 0;
+  padding: 12px;
+  border: 1px dashed #2228;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.variations_form select {
+margin: 0 !important;
+padding: 12px !important;
+border-right: 9px solid #f6f6f6 !important;
+outline: 1.6px dashed #00000044 !important;
+background: #ddd4
+}
+
+.wc-stripe-cart-checkout-container ul.wc_stripe_cart_payment_methods,
+.wc-stripe-product-checkout-container ul.wc_stripe_product_payment_methods {
+display: block;
+margin: 0 2px !important;
+padding: 0 2px !important
+}
+
+a#primary-menu:hover {
+outline-offset: 0;
+outline: 2px dashed #2fe4
+}
+
+.summary.entry-summary>form>table>tbody>tr>* {
+padding: 6px
+}
+
+.label {
+text-align: right
+}
+
+.woocommerce-variation-add-to-cart {
+text-align: center;
+width: 200px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap
+}
+
+.value {
+width: 22px
+}
+
+.term-description {
+text-align: center
+}
+
+.wooac-popup {
+max-width: 480px;
+background-color: #fffd;
+padding: 0;
+padding-bottom: 12px;
+border: none;
+font-size: 14px;
+-webkit-transition: all .42s;
+transition: all .42s
+}
+
+.wooac-text,
+.wooac-cart-content {
+text-align: left;
+margin: 0 12%
+}
+
+.wooac-popup .wooac-action a {
+margin: 6px;
+text-align: left;
+line-height: 1;
+vertical-align: middle;
+padding: 12px;
+border: 1.62px dashed #fffa;
+font-size: 14px;
+font-weight: 600;
+color: #222;
+-webkit-transition: all .2s;
+transition: all .2s
+}
+
+button.single_add_to_cart_button.button.alt {
+box-shadow: 0 0 12px 8px #ffffffbb, 0 0 28px #0002;
+letter-spacing: 1px;
+background: #bbb2;
+width: 140px;
+padding: 16px;
+display: block;
+border: 2px outset #bbb6
+}
+
+.wp-block-separator {
+border: none;
+border-top: 2px dashed #0001;
+margin: 16px 0;
+box-shadow: 0 0 12px #fff
+}
+
+.wp-block-separator .has-alpha-channel-opacity {
+background: #bbb2
+}
+
+.wp-block-preformatted {
+text-align: center
+}
+
+#menu-catshop {
+background: #fff;
+display: flex;
+flex-direction: row;
+justify-content: space-evenly;
+padding: 14px 0;
+width: 100%;
+flex-wrap: wrap
+}
+
+#menu-below a {
+display: block;
+padding: 12px 22px
+}
+
+#menu-catshop a {
+background: #fff4;
+padding: 22px 24px
+}
+
+a.woocommerce-loop-product__link {
+padding: 0
+}
+
+.widget-area a {
+padding: .6em
+}
+
+#cpsw-payment-request-wrapper.cpsw-product.sticky {
+position: absolute;
+z-index: 1000000;
+clear: both;
+padding: 10px 0;
+border: none;
+left: 0;
+width: 100% !important;
+max-width: 100vw;
+background: #0004;
+height: 44px;
+margin-top: 142px
+}
+
+a.page-numbers {
+background: #2222;
+padding: 10px 14px;
+border: 4px dotted #006;
+border-radius: 8px;
+margin: 22px
+}
+
+ul.page-numbers {
+width: 100%;
+display: flex;
+margin: 120px 0 62px;
+flex-direction: row;
+justify-content: center;
+flex-wrap: wrap;
+align-content: center;
+align-items: center;
+gap: 12px
+}
+
+.woocommerce-tabs ul.tabs {
+list-style: none;
+margin-left: 24px;
+padding: 0;
+width: 80%;
+text-align: left
+}
+
+.tabs li {
+border-top: 2px dashed #4444;
+border-left: 2px dashed #4444;
+border-right: 2px dashed #4444;
+border-bottom: 112px solid #eee;
+position: relative;
+line-height: 1;
+padding: 0 12px;
+margin-bottom: -112px !important;
+z-index: 0;
+background: #fff8
+}
+
+.wc-tab {
+width: 88%;
+color: #222;
+border: 2px dashed #4444;
+padding: 6px;
+margin-top: 0;
+margin-bottom: 88px;
+background: #fff;
+position: relative
+}
+
+ul.tabs {
+gap: 2px 11px;
+display: flex;
+list-style-type: none;
+margin-block-start: 0;
+margin-block-end: 0;
+margin-inline-start: 0;
+margin-inline-end: 0;
+padding-inline-start: 0;
+unicode-bidi: isolate;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: center
+}
+
+.site-main {
+width: 100%
+}
+
+.single-product div.product .woocommerce-product-gallery {
+position: relative;
+float: unset
+}
+
+input,
+text,
+textarea,
+button,
+select {
+font-family: monospace;
+max-width: 100%
+}
+
+ul.products li.product img {
+margin: auto;
+display: block;
+width: 290px;
+min-width: 99%
+}
+
+.variations select {
+padding: 12px;
+background: #bbb2;
+font-size: 14px;
+border: 2px outset #bbbb;
+border-radius: 2.4px;
+margin: 12px 0;
+color: #222b
+}
+
+.related .products {
+width: 100%
+}
+
+#menu-down a,
+#menu-up a {
+background: #ffffff !important;
+border: 2px dashed #bbb4;
+box-shadow: 0 0 6px #00000012
+}
+
+#menu-down a:hover,
+#menu-up a:hover {
+background: #ffffff !important;
+border: 6px dashed #bbb4;
+box-shadow: 0 0 6px #00000062
+}
+
+.woocommerce-product-gallery {
+outline: 1px dashed #bbb;
+background: #fff;
+display: flex;
+margin: 12px;
+padding: 12px;
+box-shadow: 0 0 22px #00000022, 0 0 12px 6px #fff;
+background: #fff
+}
+
+.woocommerce-product-gallery img {
+margin: auto;
+display: flex;
+max-width: 480px;
+}
+
+.wp-block-woocommerce-filled-cart-block {
+flex-direction: unset;
+padding: 1vmin;
+margin: 0 auto 16px;
+background: #fffb
+}
+
+.woocommerce-product-gallery__image:first-child {
+width: 100%
+}
+
+.qty {
+width: 28px;
+height: 22px;
+text-align: center
+}
+
+
+.variations_form select,
+.variations_form input,
+.variations_form button {
+margin: 6px;
+	font-size:.8rem!important;
+border: 1px dashed #0000000f
+}
+
+.variations {
+display: flex;
+justify-content: center;
+}
+
+.woocommerce-product-gallery__image:first-child {
+width: 100%;
+display: flex;
+justify-content: center
+}
+
+.woocommerce-product-gallery__wrapper {
+display: flex;
+flex-direction: row;
+width: 100%;
+justify-content: center;
+flex-wrap: wrap;
+align-content: center;
+align-items: center
+}
+
+.woocommerce-loop-product__title {
+word-break: break-all;
+font-size: 1em;
+font-weight: 400
+}
+
+.attachment-woocommerce_thumbnail {
+margin-top: -8px;
+padding: 0
+}
+
+.widget_price_filter .ui-slider .ui-slider-range {
+position: absolute;
+z-index: 1;
+display: block;
+border: 0;
+background: #4169e1
+}
+
+.widget_price_filter .price_slider_wrapper .ui-widget-content {
+background: rgb(0 0 0 / .1)
+}
+
+.widget_price_filter .ui-slider-horizontal {
+height: .5em
+}
+
+.widget_price_filter .ui-slider-horizontal .ui-slider-range {
+height: 100%
+}
+
+.woocommerce-tabs ul.tabs {
+list-style: none;
+margin: 0;
+padding: 0;
+text-align: left
+}
+
+.woocommerce-tabs ul.tabs li {
+display: block;
+margin: 0;
+position: relative
+}
+
+.woocommerce-tabs ul.tabs li a {
+padding: 1em 0;
+display: block
+}
+
+.single_variation_wrap {
+display: flex;
+flex-direction: row-reverse;
+padding-bottom: 2px;
+margin-bottom: 2px
+}
+
+.woocommerce-tabs .panel h2:first-of-type {
+margin-bottom: 1em
+}
+
+.wc-block-cart-items__row {
+border-bottom: 2px dashed #bbb
+}
+
+.widget {
+padding: 12px;
+margin-top: 12px;
+margin: auto
+}
+
+.wc-block-components-totals-item__label {
+flex-grow: 1
+}
+
+.wc-.wc-block-components-formatted-money-amount {
+white-space: nowrap
+}
+
+.wc-block-components-totals-item__value {
+font-weight: 700
+}
+
+.wc-block-components-button:not(.is-link).outlined:not(:focus) {
+box-shadow: inset 0 0 0 1px currentColor
+}
+
+body:not(.woocommerce-block-theme-has-button-styles) .wc-block-components-button:not(.is-link) {
+min-height: 2.8em
+}
+
+.wc-block-components-button:not(.is-link) {
+align-items: center;
+display: inline-flex;
+height: auto;
+justify-content: center;
+position: relative;
+text-align: center;
+transition: box-shadow .2s linear
+}
+
+.wc-block-components-drawer {
+max-width: 88vw !important;
+box-shadow: -6px 0 26px #22222288, -1px 0 #666;
+width: 400px !important
+}
+
+.wc-block-components-drawer__screen-overlay--with-slide-in .wc-block-components-drawer {
+animation-duration: .4s !important;
+animation-name: slidein !important
+}
+
+.wc-block-components-button:not(.is-link).outlined {
+background: #fff;
+color: currentColor
+}
+
+
+
+
+
+
+
+
+/* ------------ */
+/* ------------ */
+/* ------------ */
+/* ------------ */
+/* ------------ */
+.wc-block-mini-cart__button:hover {
+cursor: pointer
+}
+
+.wc-block-mini-cart__button {
+position: fixed;
+bottom: 0;
+right: 0;
+align-items: center;
+background-color: #fff0;
+border: none;
+color: inherit;
+display: flex;
+font-family: inherit;
+font-size: inherit;
+font-weight: inherit;
+padding: 16px 28px !important
+}
+
+@media (orientation:landscape) {
+.wc-block-mini-cart__button {
+right: calc(50vw - 566px);
+left: unset
+}
+}
+
+.wc-block-mini-cart__badge {
+align-items: center;
+border-radius: 50%;
+border: 1.2px dashed #2226;
+box-sizing: border-box;
+display: flex;
+font-weight: 400;
+font-size: 14px;
+color: #888;
+height: 1.5em;
+justify-content: center;
+min-width: 1.5em;
+padding: .25em;
+position: absolute;
+right: 1.6em;
+bottom: 2.8em;
+white-space: nowrap;
+z-index: 1
+}
+
+.wc-block-mini-cart__button svg {
+width: 2.4em;
+height: 2.4em
+}
+
+.woofc-area.woofc-style-01 .woofc-area-bot .woofc-action .woofc-action-inner>div {
+width: 50%;
+margin: 0 5px;
+border: 2px dashed #44444444;
+}
+
+.woofc-area.woofc-style-01 .woofc-area-mid .woofc-item .woofc-item-inner {
+outline: 1px dashed #eeeeee;
+}
+
+.woofc-area.woofc-position-05 .woofc-inner {
+max-height: 94vh;
+-webkit-transform: translate3d(0, -50%, 0);
+transform: translate3d(0, -50%, 0);
+}
+
+.woofc-area.woofc-style-02 .woofc-area-bot .woofc-action .woofc-action-inner>div {
+height: ;
+color: #444444 !important;
+line-height: 0;
+text-align: center;
+padding: 18px;
+box-sizing: border-box;
+background-color: #bbbbbb88;
+color: #000000;
+margin: 2px 6% 0;
+font-weight: 700;
+border-width: 1px;
+border-style: solid;
+border-color: #eeee;
+text-decoration: none;
+display: inline-block;
+width: 88%;
+text-transform: uppercase;
+border-radius: 0;
+-moz-border-radius: 0;
+-webkit-border-radius: 0;
+-webkit-transition: all 0.5s;
+-moz-transition: all 0.5s;
+-ms-transition: all 0.5s;
+-o-transition: all 0.5s;
+transition: all 0.5s;
+}
+
+.woofc-area.woofc-position-05 {
+position: fixed;
+left: 50%;
+top: 0;
+width: 496px;
+max-width: 88vw;
+border-radius: 0;
+}
+
+.woofc-area-top {
+height: 46px !important;
+line-height: 40px !important;
+padding: 0 0px 0 20px !important;
+position: relative;
+text-transform: uppercase;
+color: #ffffff;
+font-weight: 700;
+background: #bbbbbb;
+border-bottom: 4px dashed #22222266;
+font-size: 16px;
+}
+
+.woofc-area.woofc-style-01 .woofc-area-top .woofc-close {
+position: absolute;
+top: 22px;
+right: 8px;
+display: block;
+cursor: pointer;
+}
+
+.woofc-area.woofc-style-01 .woofc-area-top .woofc-close {
+position: absolute;
+top: 24px;
+right: 20px;
+display: block;
+cursor: pointer;
+font-size: 22px;
+color: #ffffff;
+text-align: center;
+-webkit-transform: translateY(-50%);
+transform: translateY(-50%);
+}
+
+color: #ffffff;
+text-align: center;
+-webkit-transform: translateY(-50%);
+transform: translateY(-50%);
+}
+
+.woofc-area-mid {
+flex-grow: 1;
+background: #88888822;
+position: relative;
+margin: 0 !important;
+padding: 20px 0 20px 0;
+overflow-x: hidden;
+overflow-y: auto;
+}
+
+.woofc-area-bot {
+padding: 20px 2px 28px 2px;
+border-top: 4px dashed #22222266;
+color: #000000;
+background: #888888ee;
+}
+
+.woofc-area.woofc-style-01 .woofc-area-bot .woofc-action .woofc-action-inner>div a,
+.woofc-area.woofc-style-02 .woofc-area-bot .woofc-action .woofc-action-inner>div a,
+.woofc-area.woofc-style-03 .woofc-area-bot .woofc-action .woofc-action-inner>div a,
+.woofc-area.woofc-style-04 .woofc-area-bot .woofc-action .woofc-action-inner>div a {
+outline: none;
+color: #020202;
+}
+
+.woofc-count {
+width: 60px;
+height: 60px;
+line-height: 60px;
+text-align: center;
+background-color: #ffffff00;
+display: block;
+cursor: pointer;
+position: fixed;
+left: 40px;
+bottom: 40px;
+z-index: 99999997;
+border-radius: 4px;
+-moz-border-radius: 4px;
+-webkit-border-radius: 4px;
+-moz-box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 20px;
+-webkit-box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 20px;
+box-shadow: none;
+-webkit-transition: all 0.5s;
+-moz-transition: all 0.5s;
+-ms-transition: all 0.5s;
+-o-transition: all 0.5s;
+transition: all 0.5s;
+}
+
+.woofc-count span {
+position: absolute;
+top: -6px;
+right: -6px;
+height: 28px;
+width: 28px;
+font-size: 14px;
+letter-spacing: 0px;
+line-height: 24px;
+text-align: center;
+background: #ffffff !important;
+color: #444466;
+font-weight: 600;
+border-radius: 50%;
+-moz-border-radius: 50%;
+-webkit-border-radius: 50%;
+border: 2px dashed #00000066;
+outline: 2px solid #44444422;
+}
+
+.woofc-count.woofc-count-shake {
+animation: none;
+transform: none;
+transform: none;
+backface-visibility: hidden;
+perspective: none;
+}
+
+.editor-styles-wrapper table.wc-block-cart-items,
+table.wc-block-cart-items {
+width: 100%;
+height: 100%;
+padding-bottom: 66px;
+}
+
+.wc-block-mini-cart__footer .wc-block-mini-cart__footer-actions {
+display: flex;
+justify-content: space-between;
+width: 100%;
+}
+
+.wc-block-components-button:not(.is-link) {
+align-items: center;
+display: inline-flex;
+height: auto;
+justify-content: center;
+position: relative;
+text-align: center;
+transition: .4s;
+}
+
+.wc-block-components-button:not(.is-link).outlined {
+background: #ffffff;
+opacity: 1;
+color: #000000;
+padding: 0 18px;
+}
+
+.wc-block-components-button__text {
+padding: 0 18px;
+}
+
+.wc-block-components-totals-item__label {
+flex-grow: 1;
+}
+
+.wc-block-mini-cart__footer .wc-block-components-totals-item.wc-block-mini-cart__footer-subtotal .wc-block-components-totals-item__description {
+display: unset;
+font-size: .8em;
+font-weight: 400;
+}
+
+.wc-block-mini-cart__items {
+display: flex;
+flex-direction: column;
+flex-grow: 1;
+overflow-y: auto;
+padding: 9px 9px 0;
+height: 98vh;
+}
+
+.wc-block-mini-cart__footer {
+border-top: 1.2px solid #444444;
+padding: 24px 16px;
+position: relative;
+bottom: 0;
+background: #f0f0f066;
+}
+
+.wc-block-components-totals-item__description {
+font-weight: 400;
+}
+
+h2.wc-block-mini-cart__title {
+background: #fefefe;
+gap: 22px;
+display: flex;
+font-size: 1.1em !important;
+margin: 0;
+border-bottom: 1px solid #444444;
+padding: 12px 22px !important;
+text-decoration: underline #bbbbbb;
+z-index: 1;
+justify-content: flex-start;
+font-weight: 600;
+flex-direction: row;
+}
+
+.wc-block-mini-cart__footer .wc-block-mini-cart__footer-actions .wp-block-woocommerce-mini-cart-cart-button-block {
+background: #ffffff;
+color: #222222;
+}
+
+.wc-block-components-button:not(.is-link).outlined:hover {
+background-color: #1e1e1e;
+color: #ffffff;
+opacity: 1;
+}
+
+.wp-block-woocommerce-empty-mini-cart-contents-block,
+.wp-block-woocommerce-filled-mini-cart-contents-block {
+background: inherit;
+position: fixed;
+display: flex;
+flex-direction: column;
+height: 100%;
+width: 100%;
+max-height: -moz-available;
+max-height: fill-available;
+}
+
+.wc-block-mini-cart__footer {
+border-top: 1.2px solid #444;
+padding: 24px 16px;
+position: relative;
+bottom: 0;
+background: #f6f6f6;
+}
+
+.wc-block-components-totals-item.wc-block-mini-cart__footer-subtotal {
+width: 100%;
+display: flex;
+gap: 12px;
+padding-bottom: 12px;
+flex-direction: row;
+flex-wrap: wrap;
+}
+
+.wp-block-woocommerce-empty-mini-cart-contents-block,
+.wp-block-woocommerce-filled-mini-cart-contents-block {
+background: inherit;
+display: flex;
+flex-direction: column;
+height: 100%;
+max-height: -moz-available;
+max-height: fill-available;
+}
+
+.wc-block-mini-cart__items::-webkit-scrollbar {
+width: 9px;
+	z-index:9999;transition:.2s;
+background: #ffddbe;
+border-left: 1.6px solid #bb6666;
+}
+
+.wc-block-mini-cart__items::-webkit-scrollbar-thumb {
+background: #666666;
+	z-index:999999;transition:.2s;
+border: 1.2px dashed #000000;
+}
+
+.wp-block-woocommerce-empty-mini-cart-contents-block,
+.wp-block-woocommerce-filled-mini-cart-contents-block {
+background: inherit;
+display: flex;
+flex-direction: column;
+height: 100%;
+max-height: -moz-available;
+max-height: fill-available;
+}
+
+.woofc-area.woofc-style-02 .woofc-area-bot .woofc-continue {
+margin-right: ;
+color: #ffffff !importan;
+z-index: 11;
+display: none;
+width: 100%;
+transform: translatey(22px);
+text-align: center;
+background: #44444444;
+padding: 18px;
+text-transform: uppercase;
+border-bottom: 1px solid #444;
+cursor: pointer;
+-webkit-transition: all 0.5s;
+-moz-transition: all 0.5s;
+-ms-transition: all 0.5s;
+-o-transition: all 0.5s;
+transition: all 0.5s;
+}
+input {
+/* 	color:#668888!important; */
+  min-width: 10px;
+  min-height: 10px;
+display:flex!important;
+	justify-content:end!important;  z-index: auto;
+	background:#fffefb !important;
+/*   padding:12px   12px !important; */
+  font-size: 16px !important;
+  font-family:monospace !important;
+	outline: 1px solid #bbddff !important;
+	box-shadow:1px 0px 5px 0px #000000bb !important;
+/*   display: auto !important; */
+/*   content: none !important; */
+  writing-mode: inherit !important;
+	text-indent:5px;
+}
+.wc-block-components-form .wc-block-components-text-input input[type=email], .wc-block-components-form .wc-block-components-text-input input[type=number], .wc-block-components-form .wc-block-components-text-input input[type=password], .wc-block-components-form .wc-block-components-text-input input[type=tel], .wc-block-components-form .wc-block-components-text-input input[type=text], .wc-block-components-form .wc-block-components-text-input input[type=url], .wc-block-components-text-input input[type=email], .wc-block-components-text-input input[type=number], .wc-block-components-text-input input[type=password], .wc-block-components-text-input input[type=tel], .wc-block-components-text-input input[type=text], .wc-block-components-text-input input[type=url] {
+  border: 1,2px dashed #00000055;
+  border-radius: 2px;
+  box-sizing: border-box;
+  color: #2b2d2f;
+  font-family: inherit;
+  font-size: inherit;
+  font-size: 16px;
+  font-style: inherit;
+  font-weight: inherit;
+  height: 45px;
+  letter-spacing: inherit;
+  line-height: inherit;
+  line-height:1 ;
+  margin:  auto;
+  min-height: 0;
+  padding: 10px 10px;
+  text-decoration: inherit;
+  text-transform: inherit;
+  width: 100%;
+}
+.wc-block-components-form .wc-block-components-text-input input:-webkit-autofill+label, .wc-block-components-form .wc-block-components-text-input.is-active label, .wc-block-components-text-input input:-webkit-autofill+label, .wc-block-components-text-input.is-active label {
+  top: 1px;
+  left: 5px;
+  transform: scale(.75);
+  color: #555555;
+}
+			.wc-block-checkout__form .wc-block-components-address-form__country .wc-blocks-components-select {
+  margin-top: 10px;background:#fffefb !important;
+/*   padding:12px   12px !important; */
+  font-size: 16px !important;
+  font-family:monospace !important;
+	outline: 1px solid #bbddff !important;
+	box-shadow:1px 0px 5px 0px #00000055 !important;
+}
+.wc-blocks-components-select .wc-blocks-components-select__select {
+  appearance: none;
+  background: #fffef4;
+  border: 1px dashed
+	#666666;
+  border-radius: 2px;
+  box-sizing: border-box;
+  color: #2b2d2f;
+  font-family: inherit;
+  font-size: inherit;
+  font-size: 16px;
+  font-style: inherit;
+  font-weight: inherit;
+  height: 50px;
+  letter-spacing: inherit;
+  line-height: inherit;
+  line-height: 25px;
+  padding: 16px 9px 0;
+  text-decoration: inherit;
+  text-transform: inherit;
+  width: 100%;
+}
+.wc-block-components-radio-control--highlight-checked:has(input){
+  position: relative;
+	display:;
+	flex-direction:;
+	  background: #fdfeff;
+	box-shadow:1px 0px 25px 0px #ffffbb12 !important;
+
+}
+.customize-partial-edit-shortcut {
+  display: none;
+}

@@ -1,0 +1,62 @@
+
+
+
+html,body{font:12px 400 monospace;}
+h1 {
+  color: #22bbdd;
+  font-size: 12px!important;
+  font-weight:400;
+  margin: 0;
+}
+h2 {
+
+  color: #88bbdd;
+  font-size: 1rem;
+  margin: 0;  font-weight:400;
+
+}
+#screen-meta-links {
+float: unset;
+margin: 0;
+position: absolute;
+}
+#dashboard-widgets .meta-box-sortables {
+min-height: 100px;
+line-height:1;
+margin: 0;
+width: 100%;
+overflow: visible;
+}
+#wpbody-content #dashboard-widgets #postbox-container-1 {
+width: 100%!important;
+}
+
+.wrap h1{font: 400 12px monospace;}
+#wpbody-content {font: 400 12px monospace;}
+
+#template {
+  background: pink!important;
+  filter: invert(.9);
+  position: absolute;
+  top: 62px;
+  display: inline;
+  opacity: .9;
+}
+
+.SimpleHistory__diff__contents {
+  max-height: 66vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.postbox .inside h2, .wrap [class$=icon32]+h2, .wrap h1, .wrap>h2:first-child {
+  font-size: 12px;
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  color: darkcyan;
+  letter-spacing: 2px;
+  text-shadow: 0 0 2px BLACK;
+  text-decoration: 6px underline dotted pink;
+}
